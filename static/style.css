@@ -1,0 +1,26 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.card {
+    border: none;
+}
+
+.product-image {
+    height: 220px;
+    object-fit: cover;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 600;
+}
+
+.table {
+    background-color: white;
+}

@@ -1,0 +1,8 @@
+Flask
+Flask-Login
+Flask-CORS
+pymongo
+python-dotenv
+Werkzeug
+certifi
+dnspython
